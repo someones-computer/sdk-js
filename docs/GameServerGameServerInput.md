@@ -12,7 +12,7 @@ Name | Type
 `name` | string
 `kind` | string
 `version` | string
-`settings` | { [key: string]: string | null; }
+`settings` | { [key: string]: any | null; }
 `volume` | string
 
 ## Example
