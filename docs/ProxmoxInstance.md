@@ -14,7 +14,7 @@ Name | Type
 `status` | string
 `lastSeenAt` | Date
 `lastError` | string
-`version` | { [key: string]: string | null; }
+`version` | { [key: string]: any | null; }
 `templateVmid` | number
 `templateAlpineVersion` | string
 `templateBuiltAt` | Date

@@ -15,7 +15,7 @@ Name | Type
 `publicHost` | string
 `roles` | Array&lt;string&gt;
 `lastSeenAt` | Date
-`capacity` | { [key: string]: string | null; }
+`capacity` | { [key: string]: any | null; }
 `labels` | { [key: string]: string; }
 `ingressInstalledAt` | Date
 `ingressError` | string
