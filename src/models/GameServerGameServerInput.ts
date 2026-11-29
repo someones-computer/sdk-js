@@ -42,7 +42,7 @@ export interface GameServerGameServerInput {
     /**
      * The fields of the game's settings schema. A field left out takes its default.
      */
-    settings?: { [key: string]: any | null; };
+    settings?: { [key: string]: string | null; };
     /**
      * The slug of an unused volume in the organization. Null makes a new volume named like the server.
      */

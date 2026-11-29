@@ -7,7 +7,7 @@ Replace the settings, and optionally the version, of a game server. A running se
 
 Name | Type
 ------------ | -------------
-`settings` | { [key: string]: any | null; }
+`settings` | { [key: string]: string | null; }
 `version` | string
 
 ## Example

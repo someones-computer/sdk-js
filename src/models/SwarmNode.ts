@@ -38,7 +38,7 @@ export interface SwarmNode {
     /**
      * This node's share of the cluster's capacity, as the reconciler read it.
      */
-    capacity?: { [key: string]: any | null; } | null;
+    capacity?: { [key: string]: string | null; } | null;
     /**
      * 
      */
