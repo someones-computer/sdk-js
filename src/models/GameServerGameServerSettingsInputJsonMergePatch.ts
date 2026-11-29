@@ -22,7 +22,7 @@ export interface GameServerGameServerSettingsInputJsonMergePatch {
     /**
      * 
      */
-    settings?: { [key: string]: any | null; } | null;
+    settings?: { [key: string]: string | null; } | null;
     /**
      * 
      */

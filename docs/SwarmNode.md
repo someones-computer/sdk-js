@@ -10,7 +10,7 @@ Name | Type
 `nodeId` | string
 `hostname` | string
 `state` | string
-`capacity` | { [key: string]: any | null; }
+`capacity` | { [key: string]: string | null; }
 `id` | string
 `createdAt` | Date
 `updatedAt` | Date

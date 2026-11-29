@@ -60,7 +60,7 @@ export interface ProxmoxInstance {
      * Observed `GET /version` snapshot (release, repoid). Observed state, so it
      * is whatever the last probe saw and is never authoritative.
      */
-    version?: { [key: string]: any | null; } | null;
+    version?: { [key: string]: string | null; } | null;
     /**
      * The vmid of the Alpine template `app:proxmox:template` last built here, or
      * null if it has never been run against this endpoint. This is what makes a
