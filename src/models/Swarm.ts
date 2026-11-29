@@ -74,7 +74,7 @@ export interface Swarm {
      * whatever {@see \App\Service\Swarm\SwarmHealth::$capacity} carried at the
      * last successful probe.
      */
-    capacity?: { [key: string]: string | null; } | null;
+    capacity?: { [key: string]: any | null; } | null;
     /**
      * 
      */
