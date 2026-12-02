@@ -56,27 +56,27 @@ export interface ApplicationsListRequest {
      */
     page?: number;
     /**
-     * 
+     * Only applications with this exact slug.
      */
     slug?: string;
     /**
-     * 
+     * Only applications with this exact slug.
      */
     slug2?: Array<string>;
     /**
-     * 
+     * Only applications of this organization, by IRI.
      */
     organization?: string;
     /**
-     * 
+     * Only applications of this organization, by IRI.
      */
     organization2?: Array<string>;
     /**
-     * 
+     * Only applications of the organization with this exact slug.
      */
     organizationSlug?: string;
     /**
-     * 
+     * Only applications of the organization with this exact slug.
      */
     organizationSlug2?: Array<string>;
 }
@@ -278,7 +278,7 @@ export class ApplicationApi extends runtime.BaseAPI {
         }
 
         if (requestParameters['slug2'] != null) {
-            queryParameters['slug[]'] = requestParameters['slug2'];
+            queryParameters['slug[]'] = requestParameters['slug2']!.join(runtime.COLLECTION_FORMATS["csv"]);
         }
 
         if (requestParameters['organization'] != null) {
@@ -286,7 +286,7 @@ export class ApplicationApi extends runtime.BaseAPI {
         }
 
         if (requestParameters['organization2'] != null) {
-            queryParameters['organization[]'] = requestParameters['organization2'];
+            queryParameters['organization[]'] = requestParameters['organization2']!.join(runtime.COLLECTION_FORMATS["csv"]);
         }
 
         if (requestParameters['organizationSlug'] != null) {
@@ -294,7 +294,7 @@ export class ApplicationApi extends runtime.BaseAPI {
         }
 
         if (requestParameters['organizationSlug2'] != null) {
-            queryParameters['organization.slug[]'] = requestParameters['organizationSlug2'];
+            queryParameters['organization.slug[]'] = requestParameters['organizationSlug2']!.join(runtime.COLLECTION_FORMATS["csv"]);
         }
 
         const headerParameters: runtime.HTTPHeaders = {};

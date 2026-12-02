@@ -258,17 +258,17 @@ async function example() {
   const body = {
     // number | The collection page number (optional)
     page: 56,
-    // string |  (optional)
+    // string | Only applications with this exact slug. (optional)
     slug: slug_example,
-    // Array<string> |  (optional)
+    // Array<string> | Only applications with this exact slug. (optional)
     slug2: ...,
-    // string |  (optional)
+    // string | Only applications of this organization, by IRI. (optional)
     organization: organization_example,
-    // Array<string> |  (optional)
+    // Array<string> | Only applications of this organization, by IRI. (optional)
     organization2: ...,
-    // string |  (optional)
+    // string | Only applications of the organization with this exact slug. (optional)
     organizationSlug: organizationSlug_example,
-    // Array<string> |  (optional)
+    // Array<string> | Only applications of the organization with this exact slug. (optional)
     organizationSlug2: ...,
   } satisfies ApplicationsListRequest;
 
@@ -290,12 +290,12 @@ example().catch(console.error);
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **page** | `number` | The collection page number | [Optional] [Defaults to `1`] |
-| **slug** | `string` |  | [Optional] [Defaults to `undefined`] |
-| **slug2** | `Array<string>` |  | [Optional] |
-| **organization** | `string` |  | [Optional] [Defaults to `undefined`] |
-| **organization2** | `Array<string>` |  | [Optional] |
-| **organizationSlug** | `string` |  | [Optional] [Defaults to `undefined`] |
-| **organizationSlug2** | `Array<string>` |  | [Optional] |
+| **slug** | `string` | Only applications with this exact slug. | [Optional] [Defaults to `undefined`] |
+| **slug2** | `Array<string>` | Only applications with this exact slug. | [Optional] |
+| **organization** | `string` | Only applications of this organization, by IRI. | [Optional] [Defaults to `undefined`] |
+| **organization2** | `Array<string>` | Only applications of this organization, by IRI. | [Optional] |
+| **organizationSlug** | `string` | Only applications of the organization with this exact slug. | [Optional] [Defaults to `undefined`] |
+| **organizationSlug2** | `Array<string>` | Only applications of the organization with this exact slug. | [Optional] |
 
 ### Return type
 
