@@ -56,11 +56,11 @@ export interface OrganizationsListRequest {
      */
     page?: number;
     /**
-     * 
+     * Only the organization with this exact slug.
      */
     slug?: string;
     /**
-     * 
+     * Only the organization with this exact slug.
      */
     slug2?: Array<string>;
 }
@@ -262,7 +262,7 @@ export class OrganizationApi extends runtime.BaseAPI {
         }
 
         if (requestParameters['slug2'] != null) {
-            queryParameters['slug[]'] = requestParameters['slug2'];
+            queryParameters['slug[]'] = requestParameters['slug2']!.join(runtime.COLLECTION_FORMATS["csv"]);
         }
 
         const headerParameters: runtime.HTTPHeaders = {};

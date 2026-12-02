@@ -258,9 +258,9 @@ async function example() {
   const body = {
     // number | The collection page number (optional)
     page: 56,
-    // string |  (optional)
+    // string | Only the organization with this exact slug. (optional)
     slug: slug_example,
-    // Array<string> |  (optional)
+    // Array<string> | Only the organization with this exact slug. (optional)
     slug2: ...,
   } satisfies OrganizationsListRequest;
 
@@ -282,8 +282,8 @@ example().catch(console.error);
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **page** | `number` | The collection page number | [Optional] [Defaults to `1`] |
-| **slug** | `string` |  | [Optional] [Defaults to `undefined`] |
-| **slug2** | `Array<string>` |  | [Optional] |
+| **slug** | `string` | Only the organization with this exact slug. | [Optional] [Defaults to `undefined`] |
+| **slug2** | `Array<string>` | Only the organization with this exact slug. | [Optional] |
 
 ### Return type
 
